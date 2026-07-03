@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /admin/*
+Disallow: /search
+
+# Google AdSense crawler — allow full access
+User-agent: Mediapartners-Google
+Allow: /
+
+# Sitemap
+Sitemap: /sitemap.xml
