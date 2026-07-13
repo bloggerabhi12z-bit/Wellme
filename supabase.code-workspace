@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "supabase"
+		},
+		{
+			"path": ".lovable"
+		},
+		{
+			"path": "public"
+		},
+		{
+			"path": "scripts"
+		},
+		{
+			"path": "src"
+		}
+	]
+}
